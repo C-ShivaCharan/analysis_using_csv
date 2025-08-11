@@ -1,0 +1,21 @@
+date,product,category,quantity,unit_price
+2025-01-05,Mouse,Electronics,5,450
+2025-01-08,Keyboard,Electronics,3,700
+2025-01-12,USB Cable,Electronics,10,150
+2025-02-03,Notebook,Stationery,15,50
+2025-02-07,Pencil,Stationery,20,10
+2025-02-15,Laptop,Electronics,2,55000
+2025-03-01,Desk Chair,Furniture,1,3500
+2025-03-04,Pen,Stationery,25,15
+2025-03-10,Monitor,Electronics,2,12000
+2025-04-02,Headphones,Electronics,4,2500
+2025-04-05,Desk,Furniture,1,7500
+2025-04-15,Notebook,Stationery,10,50
+2025-05-01,Mouse,Electronics,6,450
+2025-05-03,Keyboard,Electronics,4,700
+2025-05-05,Laptop,Electronics,1,55000
+2025-05-10,Desk Chair,Furniture,2,3500
+2025-06-01,USB Cable,Electronics,12,150
+2025-06-03,Pen,Stationery,30,15
+2025-06-05,Monitor,Electronics,1,12000
+2025-06-07,Headphones,Electronics,3,2500
